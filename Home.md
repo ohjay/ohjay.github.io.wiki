@@ -1,1 +1,1 @@
-Welcome to the ohjay.github.io wiki!
+Welcome to the ohjay.github.io wiki! There's not a whole lot going on around here at the moment.
