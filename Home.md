@@ -1,3 +1,3 @@
-Welcome to the ohjay.github.io wiki! There's not a whole lot going on at the moment, so I'm not entirely sure what you're doing here. :)
+Welcome to the ohjay.github.io wiki! I'm not entirely sure how you got here, but feel free to take a look around.
 
 If you have any problems with the website, please let me know via [email](mailto:owenjow@berkeley.edu). Any [constructive] feedback would be greatly appreciated (good is good, but bad is even better)! I'll be happy to try and fix whatever bugs you find... although to be completely honest, my perfectionist subconscious wouldn't really give me a choice in the matter.
